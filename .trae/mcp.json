@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "PaddleOCR-VL": {
+      "command": "C:\\Windows\\System32\\uvx.exe",
+      "args": [
+        "--from",
+        "paddleocr-mcp",
+        "paddleocr_mcp"
+      ],
+      "env": {
+        "PADDLEOCR_MCP_PIPELINE": "PaddleOCR-VL",
+        "PADDLEOCR_MCP_PPOCR_SOURCE": "aistudio",
+        "PADDLEOCR_MCP_SERVER_URL": "https://bd6a5aeey18fde31.aistudio-app.com",
+        "PADDLEOCR_MCP_AISTUDIO_ACCESS_TOKEN": "06072ac0840dddf9cad9bc4047de5c84cccf9e8a"
+      }
+    }
+  }
+}
